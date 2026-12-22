@@ -15,9 +15,9 @@ window.HUB_CONFIG = {
   storage: { prefix: '2human-admin-hub' },
   modules: ['tables', 'evidence', 'page-frame'],   // page-frame: Website › Live site
   /* the one ordered file list: locally these load as files; on the mirror gate.js runs them from data/bundle.enc */
-  data: ['data/core.js?v=df9ebdd55b', 'data/fleet.js?v=4b3f8a6e1f', 'data/consultants.js?v=3dfda1c0ab', 'data/topics.js?v=089e5ea863', 'data/library-map.js?v=d18527e49e', 'data/ops.js?v=c1103bdaa0', 'data/website.js?v=da3214cc7a', 'data/website-words.js?v=1a1d344e71'],   // website.js: tools/website/build-hub-data.mjs
+  data: ['data/core.js?v=01b95741fb', 'data/fleet.js?v=01d2a85c66', 'data/consultants.js?v=3dfda1c0ab', 'data/topics.js?v=089e5ea863', 'data/answers.js?v=8efd5732ed', 'data/library-map.js?v=886c2c28b2', 'data/ops.js?v=c1103bdaa0', 'data/website.js?v=da3214cc7a', 'data/website-words.js?v=1a1d344e71'],   // website.js: tools/website/build-hub-data.mjs
   dataOptional: ['data/accounts.js?v=51611d3cde'],
-  views: ['views.js?v=99063c8bf7', 'actions.js?v=433ad33c83', 'map-views.js?v=8aaf68cb22', 'invoice-doc.js?v=ae81e4326c', 'ops.js?v=ba1157b4d9', 'website.js?v=d97aadd890'],
+  views: ['views.js?v=71e4b89667', 'actions.js?v=5f7053427d', 'map-views.js?v=8aaf68cb22', 'invoice-doc.js?v=ae81e4326c', 'ops.js?v=ba1157b4d9', 'website.js?v=d97aadd890'],
   labels: {
     /* the sign-in gate (gate.js): the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: '2human admin',
