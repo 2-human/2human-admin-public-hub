@@ -15,8 +15,8 @@ window.HUB_CONFIG = {
   storage: { prefix: '2human-admin-hub' },
   modules: ['tables', 'evidence', 'page-frame', 'charts'],   // page-frame: the brands' websites; charts: Finance
   /* the one ordered file list: locally these load as files; on the mirror gate.js runs them from data/bundle.enc */
-  data: ['data/core.js?v=ff95cedd90', 'data/fleet.js?v=3fd021159b', 'data/consultants.js?v=5782d27352', 'data/topics.js?v=089e5ea863', 'data/answers.js?v=8efd5732ed', 'data/library-map.js?v=1c84078306', 'data/ops.js?v=0aaedb2c5b', 'data/website.js?v=da3214cc7a', 'data/website-words.js?v=e4c2551cd7', 'data/brands.js?v=0f659d7199', 'data/company.js?v=028d4b6d93'],   // website.js: tools/website/build-hub-data.mjs
-  dataOptional: ['data/accounts.js?v=b6c603fe8f'],
+  data: ['data/core.js?v=ff95cedd90', 'data/fleet.js?v=da612e0e18', 'data/consultants.js?v=aaeb6f8f2f', 'data/topics.js?v=089e5ea863', 'data/answers.js?v=8efd5732ed', 'data/library-map.js?v=1c84078306', 'data/ops.js?v=0aaedb2c5b', 'data/website.js?v=da3214cc7a', 'data/website-words.js?v=e4c2551cd7', 'data/brands.js?v=0f659d7199', 'data/company.js?v=028d4b6d93'],   // website.js: tools/website/build-hub-data.mjs
+  dataOptional: ['data/accounts.js?v=6aa67d9793'],
   views: ['views.js?v=ea131682a9', 'actions.js?v=c2dee3ec7f', 'map-views.js?v=e3f098b11e', 'invoice-doc.js?v=ae81e4326c', 'ops.js?v=75791fa4de', 'website.js?v=1772555d7b', 'brand-switch.js?v=7e535ce1b6', 'client.js?v=baf58ab7a4', 'company.js?v=a07a4948f5', 'brands.js?v=50b83664ea', 'home.js?v=10440604ca'],
   labels: {
     /* the sign-in gate (gate.js): the only words a signed-out visitor sees, so they live here, not in the bundle */
